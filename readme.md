@@ -12,6 +12,7 @@ Key files:
 ## Prerequisites
 - Python 3.8+ installed
 - git (optional, for cloning)
+- dataset at Kaggle: https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants
 
 ## Recommended packages
 Typical data-science packages used by the notebooks:
