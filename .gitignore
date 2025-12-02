@@ -1,0 +1,7 @@
+.venv/
+.ipynb_checkpoints/
+documents/
+/dataset/
+/images/
+Zomato_analysis.ipynb
+zomato_cleaned_data.csv
